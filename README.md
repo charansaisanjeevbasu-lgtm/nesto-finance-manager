@@ -69,3 +69,10 @@ docker run --rm -p 5000:5000 nesto-finance-manager
 ## Disclaimer
 
 This repository contains a demonstrable product prototype. Production deployment requires authentication hardening, secure data storage, privacy review, monitoring, and compliance controls appropriate to the domain.
+
+
+## Interactive workspace
+
+The workspace includes project-specific tools and editable sample records. Open `/lab/` on the Flask server. Records are scoped to a signed browser session and stored in SQLite; set `SESSION_SECRET` and `WORKSPACE_DB` for persistent hosting. Do not enter sensitive data in this prototype.
+
+The GitHub Pages preview serves `docs/` as a standalone browser demo using local storage. Simulations are labeled in the interface.
